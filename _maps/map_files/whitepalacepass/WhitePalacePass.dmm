@@ -54,7 +54,7 @@
 /area/indoors/town/clocktower)
 "acb" = (
 /turf/closed/wall/mineral/stone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "acu" = (
 /obj/structure/trap/wall_projectile{
 	dir = 8
@@ -187,7 +187,7 @@
 	dir = 4
 	},
 /turf/open/floor/grass/cold,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "afK" = (
 /obj/structure/spider/stickyweb,
 /obj/structure/spider/stickyweb/solo,
@@ -571,10 +571,7 @@
 	pixel_x = -9;
 	pixel_y = 4
 	},
-/obj/item/reagent_containers/glass/cup/glassware{
-	pixel_x = 0;
-	pixel_y = 0
-	},
+/obj/item/reagent_containers/glass/cup/glassware,
 /obj/item/reagent_containers/glass/cup/glassware{
 	pixel_x = 10;
 	pixel_y = 7
@@ -737,7 +734,7 @@
 "avh" = (
 /obj/structure/closet/crate/crafted_closet/inn/south,
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "avK" = (
 /obj/structure/closet/crate/crafted_closet/inn,
 /obj/item/clothing/face/spectacles/golden,
@@ -786,7 +783,7 @@
 /area/indoors/town/keep/kitchen/cellar)
 "awh" = (
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "awk" = (
 /obj/machinery/light/fueledstreet/blue/wall{
 	dir = 1
@@ -1212,7 +1209,6 @@
 "aKm" = (
 /obj/structure/fluff/railing/border,
 /obj/machinery/light/fueled/firebowl/standing/blue{
-	pixel_x = 0;
 	pixel_y = 13
 	},
 /turf/open/floor/tile/checker,
@@ -1227,7 +1223,6 @@
 /area/indoors/town/merc_guild)
 "aKL" = (
 /obj/structure/fluff/statue/gargoyle/candles{
-	pixel_x = 0;
 	pixel_y = 11
 	},
 /turf/open/floor/ruinedwood,
@@ -1277,7 +1272,7 @@
 /obj/structure/flora/grass,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/cobblerock/alt,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "aMO" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/weapon/hoe,
@@ -1511,7 +1506,6 @@
 "aUN" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/rope{
-	pixel_x = 0;
 	pixel_y = -2
 	},
 /obj/item/rope{
@@ -1653,7 +1647,6 @@
 "aXs" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/bush/tundra{
-	pixel_x = 0;
 	pixel_y = 17
 	},
 /turf/open/floor/grass/cold,
@@ -1746,8 +1739,7 @@
 /area/indoors/town/keep/library)
 "aZR" = (
 /obj/structure/well/fountain{
-	pixel_x = -15;
-	pixel_y = 0
+	pixel_x = -15
 	},
 /turf/open/floor/grass/cold,
 /area/outdoors/town)
@@ -2069,8 +2061,7 @@
 	icon_state = "alt_largetable"
 	},
 /obj/item/kitchen/rollingpin{
-	pixel_x = 5;
-	pixel_y = 0
+	pixel_x = 5
 	},
 /turf/open/floor/blocks/stonered/tiny,
 /area/indoors/town/keep/kitchen)
@@ -2182,9 +2173,9 @@
 "bmV" = (
 /obj/structure/mannequin,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "bmW" = (
-/obj/structure/closet/crate/crafted_closet/crafted,
+/obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/cloak/matron,
 /obj/item/clothing/pants/trou/beltpants,
 /obj/item/clothing/shirt/undershirt/colored/black,
@@ -2447,7 +2438,6 @@
 	pixel_y = -12
 	},
 /obj/item/candle/skull{
-	pixel_y = 0;
 	pixel_x = 12
 	},
 /turf/open/floor/cobble,
@@ -2653,7 +2643,7 @@
 "bxB" = (
 /obj/structure/table/wood/plain_alt,
 /turf/closed/basic,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "bxU" = (
 /obj/structure/chair/stool,
 /turf/open/floor/cobble,
@@ -2748,7 +2738,7 @@
 	pixel_y = -4
 	},
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "bAb" = (
 /turf/open/floor/carpet/lord/corner,
 /area/indoors/town/keep/courtagent)
@@ -2878,7 +2868,6 @@
 /area/indoors/town)
 "bEg" = (
 /obj/machinery/light/fueled/firebowl{
-	pixel_x = 0;
 	pixel_y = 11
 	},
 /turf/open/floor/ruinedwood,
@@ -3029,7 +3018,7 @@
 "bJr" = (
 /obj/structure/flora/grass/bush_meagre/tundra,
 /turf/open/floor/dirt/road,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "bJA" = (
 /obj/machinery/light/fueled/hearth,
 /turf/open/floor/tile/kitchen,
@@ -3101,6 +3090,11 @@
 /obj/structure/closet/crate/crafted_closet/inn,
 /obj/item/broom,
 /obj/machinery/light/fueled/wallfire/candle,
+/obj/item/reagent_containers/glass/bucket/wooden,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
 /turf/open/floor/blocks,
 /area/under/town/basement)
 "bMv" = (
@@ -3138,7 +3132,7 @@
 	},
 /obj/structure/fluff/millstone,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "bOq" = (
 /obj/structure/fluff/railing/border{
 	dir = 4
@@ -3301,6 +3295,10 @@
 /obj/item/flashlight/flare/torch/lantern/voidlamptern,
 /turf/open/floor/metal/barograte,
 /area/under/town/basement)
+"bSF" = (
+/obj/structure/fluff/traveltile/oracle_cave,
+/turf/open/floor/snow/patchy,
+/area/outdoors/town)
 "bSK" = (
 /obj/structure/window,
 /turf/open/floor/ruinedwood,
@@ -3329,7 +3327,7 @@
 	dir = 1
 	},
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "bTV" = (
 /obj/machinery/light/fueled/torchholder{
 	pixel_y = 28
@@ -3545,7 +3543,7 @@
 	dir = 10
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "cct" = (
 /turf/closed/wall/mineral/decowood,
 /area/indoors/town/noble_manor/red)
@@ -3580,7 +3578,7 @@
 	pixel_y = -32
 	},
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "cda" = (
 /turf/closed/wall/mineral/stonebrick{
 	climbdiff = 1
@@ -3891,7 +3889,6 @@
 	pixel_y = 38
 	},
 /obj/item/burial_shroud{
-	pixel_x = 0;
 	pixel_y = 38
 	},
 /obj/item/burial_shroud{
@@ -3945,7 +3942,7 @@
 /area/indoors/town/keep/gate)
 "coI" = (
 /turf/open/water/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "coQ" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/structure/spider/stickyweb{
@@ -3973,17 +3970,13 @@
 /turf/open/floor/naturalstone,
 /area/under/cave)
 "cqU" = (
-/obj/structure/fluff/railing/border{
-	pixel_y = 0;
-	pixel_x = 0
-	},
+/obj/structure/fluff/railing/border,
 /turf/open/floor/hexstone,
 /area/indoors/town/clinic_large/apothecary)
 "cqZ" = (
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = 0;
 	pixel_y = 7
 	},
 /obj/structure/fluff/railing/wood{
@@ -4473,7 +4466,7 @@
 /obj/structure/bed/wool/double,
 /obj/item/bedsheet/double_pelt,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "cEP" = (
 /obj/structure/table/wood/plain/alt,
 /obj/item/reagent_containers/food/snacks/hardtack,
@@ -4523,7 +4516,7 @@
 "cFr" = (
 /obj/structure/fluff/clock,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "cFQ" = (
 /turf/open/floor/tile/diamond,
 /area/indoors/town/orphanage)
@@ -4709,8 +4702,7 @@
 /area/indoors/town/keep/magician)
 "cNL" = (
 /obj/structure/fluff/walldeco/med2{
-	pixel_x = -32;
-	pixel_y = 0
+	pixel_x = -32
 	},
 /turf/open/floor/herringbone,
 /area/indoors/town/clinic_large)
@@ -4767,7 +4759,7 @@
 	pixel_y = 31
 	},
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "cQd" = (
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/natural/chaff/wheat,
@@ -4980,7 +4972,7 @@
 "cVV" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/dirt/road,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "cWg" = (
 /obj/structure/fluff/traveltile{
 	aportalgoesto = "Howling_Rosewood";
@@ -5285,7 +5277,7 @@
 "dfO" = (
 /obj/structure/flora/grass/bush/wall/tall/tundra,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "dfR" = (
 /obj/machinery/light/fueled/wallfire/candle{
 	pixel_x = -32;
@@ -5334,6 +5326,11 @@
 /obj/structure/flora/hotspring_rocks,
 /turf/open/floor/grass/yel,
 /area/outdoors/basin)
+"dhK" = (
+/obj/structure/closet/crate/chest/neu_iron,
+/obj/effect/mapping_helpers/access/keyset/garrison/general,
+/turf/open/floor/blocks,
+/area/indoors/villagegarrison)
 "dhQ" = (
 /obj/structure/door/fancy{
 	name = "Clinic Storage"
@@ -5398,7 +5395,6 @@
 /area/indoors/town/noble_manor/red)
 "djx" = (
 /obj/structure/flora/grass/bush/tundra{
-	pixel_x = 0;
 	pixel_y = 10
 	},
 /turf/open/floor/grass/cold,
@@ -5498,7 +5494,7 @@
 	redstone_id = "Grenzshutters"
 	},
 /turf/open/floor/cobble,
-/area/indoors/lich)
+/area/indoors/antag/lich)
 "dmw" = (
 /obj/machinery/light/fueled/wallfire/candle/lamp{
 	pixel_y = -32
@@ -5683,7 +5679,7 @@
 	pixel_y = 7
 	},
 /obj/item/key/mnoble1_blue,
-/obj/item/key/mnoble2_yellow,
+/obj/item/key/mnoble2_green,
 /obj/item/key/mnoble3_red,
 /obj/item/key/apartments/apartment1,
 /obj/effect/mapping_helpers/access/keyset/manor/steward,
@@ -5794,7 +5790,6 @@
 	pixel_y = 34
 	},
 /obj/item/candle/scandle/lit{
-	pixel_x = 0;
 	pixel_y = 5
 	},
 /turf/open/floor/herringbone,
@@ -6000,7 +5995,7 @@
 "dDd" = (
 /obj/structure/bookcase/random,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "dDe" = (
 /turf/open/floor/carpet/red,
 /area/indoors/town/keep/hand)
@@ -6024,7 +6019,7 @@
 "dEa" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "dEd" = (
 /obj/structure/closet/crate/coffin,
 /obj/effect/decal/cleanable/dirt/cobweb{
@@ -6108,7 +6103,6 @@
 	},
 /obj/effect/decal/borderfall{
 	dir = 8;
-	pixel_x = 0;
 	pixel_y = 1
 	},
 /turf/open/floor/church,
@@ -6560,7 +6554,7 @@
 /area/indoors/town/orphanage)
 "dQh" = (
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "dQm" = (
 /obj/structure/chair/bench/coucha/r,
 /turf/open/floor/church/purple,
@@ -6727,7 +6721,7 @@
 /turf/open/floor/tile/checker,
 /area/indoors/town/keep/kitchen)
 "dWv" = (
-/obj/structure/closet/crate/crafted_closet/crafted,
+/obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/shoes/nobleboot,
 /obj/item/clothing/head/courtierhat,
 /obj/item/clothing/head/chaperon/colored,
@@ -6863,8 +6857,7 @@
 	pixel_y = -1
 	},
 /obj/structure/flora/ausbushes/ywflowers{
-	pixel_x = 4;
-	pixel_y = 0
+	pixel_x = 4
 	},
 /obj/machinery/light/fueledstreet/blue/wall,
 /turf/open/floor/grass/cold,
@@ -7028,14 +7021,6 @@
 	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town)
-"efe" = (
-/obj/structure/fluff/railing/tall/stone,
-/obj/structure/chair/bench/church/smallbench/stone{
-	pixel_x = 0;
-	pixel_y = 14
-	},
-/turf/open/floor/grass/cold,
-/area/outdoors/town)
 "efn" = (
 /obj/structure/fluff/walldeco/vinez/blue{
 	dir = 5
@@ -7098,6 +7083,10 @@
 "egC" = (
 /turf/open/openspace,
 /area/indoors/town/keep/throne)
+"egV" = (
+/obj/effect/decal/cleanable/debris/stone,
+/turf/closed/wall/mineral/decorstone,
+/area/under/town/basement)
 "ehh" = (
 /obj/effect/landmark/start/late/absolver{
 	dir = 1
@@ -7309,6 +7298,10 @@
 "enh" = (
 /turf/closed/wall/mineral/craftstone,
 /area/under/cave)
+"enz" = (
+/obj/structure/fluff/traveltile/oracle_cave,
+/turf/open/floor/snow,
+/area/outdoors/town)
 "eof" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/natural/bundle/cloth{
@@ -7517,7 +7510,7 @@
 "esb" = (
 /obj/item/bin/water,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "esl" = (
 /obj/structure/door/fancy{
 	name = "Bedroom"
@@ -7557,7 +7550,7 @@
 /obj/item/servant_bell,
 /obj/item/lipstick/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "esZ" = (
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/cobblerock,
@@ -7677,7 +7670,6 @@
 /area/indoors/town/keep/servant)
 "eur" = (
 /obj/structure/mirror/courtagent{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/herringbone,
@@ -7880,8 +7872,7 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /turf/open/floor/naturalstone,
 /area/outdoors/river)
@@ -8005,6 +7996,7 @@
 	pixel_x = 16;
 	redstone_id = "bar_shutter"
 	},
+/obj/structure/table/wood/plain,
 /turf/open/floor/ruinedwood/spiralfade,
 /area/indoors/town/tavern)
 "eEH" = (
@@ -8289,7 +8281,6 @@
 /area/outdoors/basin)
 "eNo" = (
 /obj/machinery/light/fueled/firebowl/standing{
-	pixel_x = 0;
 	pixel_y = 10
 	},
 /turf/open/floor/ruinedwood/platform,
@@ -8421,7 +8412,6 @@
 	},
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/herb/urtica{
-	pixel_x = 0;
 	pixel_y = 12
 	},
 /turf/open/floor/grass/cold,
@@ -8586,7 +8576,7 @@
 /obj/item/dice_cup/wooden/liars_dice,
 /obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "eYX" = (
 /obj/structure/chair/stool,
 /turf/open/floor/carpet/red,
@@ -8610,8 +8600,7 @@
 	pixel_y = 7
 	},
 /obj/machinery/tanningrack{
-	pixel_x = 6;
-	pixel_y = 0
+	pixel_x = 6
 	},
 /turf/open/floor/blocks,
 /area/indoors/town/keep/servant)
@@ -8910,6 +8899,7 @@
 /obj/structure/table/wood/reinf_long{
 	dir = 4
 	},
+/obj/item/repair_kit/cloth/empty,
 /turf/open/floor/ruinedwood/chevron,
 /area/indoors/town/shop)
 "fig" = (
@@ -9045,7 +9035,7 @@
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "fmk" = (
 /obj/effect/decal/carpet{
 	dir = 4;
@@ -9066,7 +9056,6 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = 0;
 	pixel_y = 4
 	},
 /turf/open/floor/ruinedwood,
@@ -9232,9 +9221,9 @@
 	},
 /obj/structure/carpet/green,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "fsw" = (
-/obj/structure/closet/crate/crafted_closet/crafted,
+/obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/shoes/nobleboot,
 /obj/item/clothing/head/courtierhat,
 /obj/item/clothing/shirt/tunic/noblecoat,
@@ -9454,7 +9443,7 @@
 "fAd" = (
 /obj/structure/carpet/green,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "fAj" = (
 /obj/structure/bars/pipe{
 	dir = 4
@@ -9905,7 +9894,7 @@
 	dir = 4
 	},
 /turf/open/floor/grass/cold,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "fOv" = (
 /obj/structure/window/openclose{
 	dir = 4
@@ -10010,7 +9999,7 @@
 	},
 /obj/structure/carpet/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "fSW" = (
 /obj/item/bin/water,
 /turf/open/floor/naturalstone,
@@ -10627,8 +10616,7 @@
 /obj/structure/rack/shelf/biggest,
 /obj/machinery/light/fueled/torchholder/c,
 /obj/item/lockpickring/mundane{
-	pixel_x = 1;
-	pixel_y = 0
+	pixel_x = 1
 	},
 /obj/item/lockpickring/mundane{
 	pixel_x = -9;
@@ -10638,7 +10626,6 @@
 /area/indoors/town/keep/courtagent)
 "gpQ" = (
 /obj/machinery/light/fueled/wallfire/big_fireplace{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/cobble,
@@ -11057,7 +11044,6 @@
 /area/indoors/town/clinic_large/apothecary)
 "gCD" = (
 /obj/structure/flora/grass/bush/tundra{
-	pixel_x = 0;
 	pixel_y = 12
 	},
 /turf/open/floor/grass/cold,
@@ -11335,7 +11321,7 @@
 /obj/structure/table/wood/plain_alt,
 /obj/item/cooking/pan,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "gLG" = (
 /obj/structure/fluff/statue/knight,
 /turf/open/floor/churchrough,
@@ -11565,7 +11551,7 @@
 	mailtag = "Green"
 	},
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "gVX" = (
 /obj/structure/lever/hidden/keep{
 	redstone_id = "K6"
@@ -11711,7 +11697,7 @@
 /area/indoors/town)
 "gZq" = (
 /turf/open/floor/dirt/road,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "gZC" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/item/carvedgem/jade/obelisk{
@@ -11851,8 +11837,7 @@
 	},
 /obj/structure/fluff/statue/knight,
 /obj/item/candle/scandle/lit{
-	pixel_x = 10;
-	pixel_y = 0
+	pixel_x = 10
 	},
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/open/floor/grass/cold,
@@ -11983,8 +11968,8 @@
 "hgY" = (
 /obj/structure/fluff/railing/border,
 /obj/structure/closet/crate/crafted_closet/dark,
-/obj/item/clothing/head/sack,
-/obj/item/clothing/head/sack,
+/obj/item/clothing/head/inqarticles/blackbag/civilian,
+/obj/item/clothing/head/inqarticles/blackbag/civilian,
 /obj/item/clothing/cloak/raincloak/colored/mortus{
 	name = "cloak"
 	},
@@ -12151,7 +12136,7 @@
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "hlD" = (
 /obj/structure/stairs/stone,
 /turf/open/floor/cobblerock,
@@ -12297,7 +12282,7 @@
 /area/indoors/town/merc_guild)
 "hqb" = (
 /turf/closed/wall/mineral/craftstone,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "hqu" = (
 /obj/structure/door/violet{
 	name = "GateKeeper Tower"
@@ -12750,7 +12735,6 @@
 	dir = 5
 	},
 /obj/item/reagent_containers/glass/cup{
-	pixel_y = 0;
 	pixel_x = -5
 	},
 /turf/open/floor/ruinedwood/darker,
@@ -12783,7 +12767,6 @@
 /area/indoors/town/clocktower)
 "hGx" = (
 /obj/structure/fluff/walldeco/painting{
-	pixel_y = 0;
 	pixel_x = -32
 	},
 /turf/open/floor/herringbone,
@@ -12916,7 +12899,7 @@
 	pixel_y = -2
 	},
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "hLI" = (
 /obj/structure/table/wood/large/corner_new{
 	dir = 4
@@ -13587,7 +13570,7 @@
 "ifs" = (
 /obj/structure/table/wood/fancy/green,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "ifv" = (
 /obj/effect/decal/borderfall{
 	dir = 1;
@@ -13733,7 +13716,7 @@
 	},
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /turf/open/floor/tile/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "ikk" = (
 /obj/structure/table/wood/plain,
 /obj/item/lockpick{
@@ -13949,10 +13932,6 @@
 /obj/structure/bars,
 /turf/open/floor/cobblerock,
 /area/indoors/town/keep/basement/thepit)
-"isR" = (
-/mob/living/simple_animal/hostile/retaliate/wolf,
-/turf/open/floor/cobble,
-/area/indoors/town/keep/basement/thepit)
 "itf" = (
 /obj/effect/spawner/map_spawner/hauntz_random,
 /turf/open/floor/cobblerock,
@@ -14070,7 +14049,6 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = 0;
 	pixel_y = 7
 	},
 /turf/open/floor/ruinedwood,
@@ -14138,7 +14116,7 @@
 	name = "Green Noble Vault"
 	},
 /turf/open/floor/tile,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "iAm" = (
 /obj/structure/door/fancy{
 	name = "Mage Tower"
@@ -14149,8 +14127,7 @@
 /area/indoors/town/keep/magician)
 "iAn" = (
 /obj/structure/closet/keyrack{
-	pixel_y = -32;
-	pixel_x = 0
+	pixel_y = -32
 	},
 /obj/effect/mapping_helpers/access/keyset/manor/courtagent,
 /obj/effect/mapping_helpers/access/locker,
@@ -14382,7 +14359,7 @@
 /obj/structure/rack/shelf,
 /obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "iIq" = (
 /obj/structure/closet/crate/drawer,
 /obj/item/servant_bell/lord{
@@ -14409,7 +14386,7 @@
 "iJO" = (
 /obj/machinery/light/fueled/firebowl/stumpb,
 /turf/open/floor/cobble,
-/area/indoors/lich)
+/area/indoors/antag/lich)
 "iKL" = (
 /obj/structure/flora/grass/water/reeds,
 /turf/open/water/clean,
@@ -14439,7 +14416,6 @@
 /area/indoors/town/keep/feast)
 "iLi" = (
 /obj/structure/fluff/statue/gargoyle/candles{
-	pixel_x = 0;
 	pixel_y = 10
 	},
 /turf/open/floor/ruinedwood/darker,
@@ -14486,7 +14462,6 @@
 "iMA" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/tundra{
-	pixel_x = 0;
 	pixel_y = 11
 	},
 /turf/open/floor/grass/cold,
@@ -14543,13 +14518,6 @@
 	},
 /turf/open/floor/carpet/red,
 /area/indoors/town/tavern)
-"iNi" = (
-/obj/structure/stairs/stone{
-	dir = 1
-	},
-/obj/machinery/light/fueled/wallfire/candle/blue,
-/turf/open/floor/cobble,
-/area/under/town/basement)
 "iNl" = (
 /obj/structure/bookcase/random{
 	pixel_y = 19;
@@ -14558,11 +14526,15 @@
 	pixel_x = 3
 	},
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "iNI" = (
 /obj/machinery/light/fueled/wallfire/candle/skull/l,
 /turf/open/floor/dirt,
 /area/under/cavewet)
+"iNM" = (
+/obj/structure/mercstatue,
+/turf/open/floor/cobble,
+/area/indoors/town/merc_guild)
 "iNV" = (
 /obj/structure/soil/mushmound,
 /obj/machinery/light/fueled/wallfire/candle/lamp,
@@ -14724,7 +14696,7 @@
 "iUb" = (
 /obj/structure/bars,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "iUf" = (
 /obj/structure/table/wood/plain_alt,
 /obj/machinery/essence/reservoir{
@@ -14735,7 +14707,7 @@
 "iUh" = (
 /obj/structure/flora/newtree/snow,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "iUi" = (
 /obj/structure/door/fancy{
 	name = "Blacksmith"
@@ -14773,7 +14745,7 @@
 /obj/structure/table/wood/plain_alt,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "iVP" = (
 /obj/structure/fluff/railing/border{
 	dir = 9
@@ -15385,7 +15357,7 @@
 	pixel_y = -1
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jlI" = (
 /obj/structure/flora/grass/bush/wall/tundra,
 /turf/open/floor/dirt/road,
@@ -15781,7 +15753,7 @@
 	},
 /obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jCS" = (
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/kitchen/spoon/iron,
@@ -15953,7 +15925,7 @@
 	pixel_y = -3
 	},
 /turf/open/floor/tile/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jIx" = (
 /obj/structure/fluff/railing/border{
 	dir = 4
@@ -15981,7 +15953,7 @@
 "jIT" = (
 /obj/structure/flora/grass,
 /turf/open/floor/cobblerock/alt,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jIX" = (
 /obj/machinery/light/fueled/wallfire/candle/blue{
 	pixel_y = -32
@@ -16353,10 +16325,7 @@
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/clinic_large/apothecary)
 "jSI" = (
-/obj/structure/fluff/walldeco/vinez/blue{
-	dir = 4
-	},
-/turf/open/floor/cobble,
+/turf/open/openspace,
 /area/under/town/basement)
 "jTe" = (
 /obj/structure/table/wood/plain,
@@ -16426,7 +16395,7 @@
 /obj/structure/closet/crate/chest/neu_fancy,
 /obj/item/book/manners,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jUk" = (
 /obj/structure/flora/grass,
 /obj/structure/closet/crate/chest/old_crate,
@@ -16477,7 +16446,7 @@
 /obj/structure/carpet/green,
 /obj/structure/carpet/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "jVy" = (
 /obj/item/bin/water/gross,
 /turf/open/floor/herringbone,
@@ -16601,7 +16570,7 @@
 /obj/effect/mapping_helpers/access/locker,
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /turf/open/floor/cobblerock,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "kdB" = (
 /obj/structure/rack,
 /obj/item/weapon/sword/short,
@@ -16894,13 +16863,13 @@
 /obj/structure/chair/bench/couch/right,
 /obj/structure/rack/shelf,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "knE" = (
 /obj/machinery/light/fueledstreet/blue{
 	dir = 4
 	},
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "knH" = (
 /obj/structure/fluff/walldeco/wantedposter/r,
 /turf/open/floor/ruinedwood/chevron,
@@ -17086,7 +17055,6 @@
 /area/indoors/soilsons)
 "ktp" = (
 /obj/structure/flora/grass/tundra{
-	pixel_x = 0;
 	pixel_y = 1
 	},
 /turf/open/floor/grass/cold,
@@ -17256,7 +17224,7 @@
 "kyY" = (
 /obj/structure/carpet/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "kzp" = (
 /turf/open/floor/churchbrick,
 /area/indoors/town/church/chapel)
@@ -17264,7 +17232,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/carpet/green,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "kzI" = (
 /obj/effect/decal/carpet/kover_purple{
 	dir = 4;
@@ -17359,7 +17327,7 @@
 "kBy" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "kBA" = (
 /obj/structure/door/green{
 	name = "forest garrison"
@@ -17475,7 +17443,7 @@
 	},
 /obj/machinery/light/fueled/wallfire/candle/r,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "kDy" = (
 /obj/effect/decal/cleanable/debris/stone,
 /turf/open/floor/cobble,
@@ -18036,7 +18004,7 @@
 "kXt" = (
 /obj/machinery/light/fueled/firebowl/standing,
 /turf/open/floor/tile,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "kXF" = (
 /obj/structure/bed/hay{
 	pixel_y = 17
@@ -18565,7 +18533,6 @@
 /area/indoors/town/church/chapel)
 "lmI" = (
 /obj/structure/flora/grass/herb/taraxacum{
-	pixel_x = 0;
 	pixel_y = 6
 	},
 /turf/open/floor/grass/cold,
@@ -18667,8 +18634,7 @@
 "lpN" = (
 /obj/effect/decal/borderfall{
 	dir = 1;
-	pixel_x = 14;
-	pixel_y = 0
+	pixel_x = 14
 	},
 /obj/effect/decal/borderfall{
 	dir = 8
@@ -18692,7 +18658,7 @@
 /obj/structure/fermentation_keg/water,
 /obj/machinery/light/fueled/wallfire/candle/r,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "lqD" = (
 /turf/closed/wall/mineral/stonebrick{
 	climbdiff = 1
@@ -18791,7 +18757,6 @@
 	},
 /obj/structure/fluff/railing/wood,
 /obj/machinery/light/fueled/firebowl/standing{
-	pixel_x = 0;
 	pixel_y = 16
 	},
 /turf/open/floor/ruinedwood,
@@ -18804,7 +18769,7 @@
 	pixel_x = -3
 	},
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "ltE" = (
 /obj/machinery/light/fueled/wallfire/candle/r,
 /obj/structure/rack/shelf/biggest,
@@ -18984,7 +18949,6 @@
 /area/indoors/town/garrison)
 "lAj" = (
 /obj/machinery/light/fueled/wallfire/candle/skull{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/cobble,
@@ -19150,7 +19114,7 @@
 /turf/open/floor/cobble,
 /area/under/town/basement)
 "lHr" = (
-/obj/structure/nocdevice{
+/obj/structure/scrying/nocdevice{
 	pixel_x = -3
 	},
 /turf/open/floor/wood,
@@ -19197,7 +19161,7 @@
 	pixel_y = 42
 	},
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "lJz" = (
 /obj/structure/fluff/statue/knight/interior/r,
 /turf/open/floor/blocks,
@@ -19397,7 +19361,7 @@
 "lOg" = (
 /obj/structure/bed/hay,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "lOs" = (
 /turf/open/openspace,
 /area/indoors/town/keep/halls/w)
@@ -19468,10 +19432,6 @@
 /obj/effect/landmark/start/feldsher,
 /turf/open/floor/carpet/red,
 /area/indoors/town/clinic_large)
-"lRy" = (
-/mob/living/simple_animal/hostile/retaliate/wolf,
-/turf/open/floor/cobblerock,
-/area/indoors/town/keep/basement/thepit)
 "lRz" = (
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/shop)
@@ -19701,7 +19661,6 @@
 	pixel_y = 7
 	},
 /obj/machinery/light/fueled/firebowl/standing{
-	pixel_x = 0;
 	pixel_y = 9
 	},
 /turf/open/floor/ruinedwood,
@@ -19894,6 +19853,7 @@
 /area/outdoors/town/keep)
 "mdO" = (
 /obj/structure/table/wood/plain,
+/obj/item/reagent_containers/peppermill,
 /turf/open/floor/tile/kitchen,
 /area/indoors/town/tavern)
 "meg" = (
@@ -19916,8 +19876,7 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /turf/open/floor/naturalstone,
 /area/under/cave)
@@ -19973,8 +19932,7 @@
 "mgE" = (
 /obj/structure/grindwheel{
 	pixel_y = 10;
-	density = 0;
-	pixel_x = 0
+	density = 0
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/shop)
@@ -20362,7 +20320,7 @@
 	pixel_y = -3
 	},
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "msS" = (
 /obj/structure/fluff/railing/border{
 	dir = 8;
@@ -20571,7 +20529,7 @@
 "mBt" = (
 /obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/tile/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "mBv" = (
 /obj/structure/hotspring/border/six,
 /turf/open/floor/cobblerock/alt,
@@ -20899,12 +20857,11 @@
 /obj/effect/mapping_helpers/access/locker,
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "mKx" = (
 /obj/structure/lever/wall{
 	redstone_id = "merchantStorage";
-	pixel_x = 19;
-	pixel_y = 0
+	pixel_x = 19
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/shop)
@@ -20933,7 +20890,7 @@
 /obj/item/clothing/pants/skirt/patkilt/colored/green,
 /obj/item/clothing/shirt/undershirt/sash/colored/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "mLf" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/cobblerock,
@@ -21187,7 +21144,6 @@
 "mRd" = (
 /obj/structure/lever/wall{
 	pixel_x = 23;
-	pixel_y = 0;
 	redstone_id = "APOTH"
 	},
 /turf/open/floor/tile/diamond/blue,
@@ -21493,7 +21449,7 @@
 /obj/structure/carpet/green,
 /obj/structure/bookcase/random,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "nbP" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/fluff/railing/wood{
@@ -21528,7 +21484,7 @@
 /area/indoors/town/clinic_large)
 "ndG" = (
 /turf/open/floor/tile/checker,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "nef" = (
 /obj/effect/falling_leaves,
 /turf/open/floor/grass/cold,
@@ -21724,7 +21680,7 @@
 "niP" = (
 /obj/structure/fermentation_keg/water,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "niZ" = (
 /obj/structure/table/map/rosewood{
 	dir = 6
@@ -22092,7 +22048,7 @@
 /area/indoors/town/clinic_large)
 "nvA" = (
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "nvQ" = (
 /obj/structure/industrial_lift/tram{
 	icon_state = "vertw"
@@ -22123,6 +22079,10 @@
 /obj/structure/fluff/railing/border,
 /turf/open/floor/ruinedwood/spiralfade,
 /area/indoors/town/steward)
+"nwx" = (
+/obj/structure/table/wood/plain,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/tavern)
 "nwC" = (
 /obj/structure/table/wood/reinforced,
 /obj/item/paper{
@@ -22404,12 +22364,12 @@
 	dir = 5
 	},
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "nCP" = (
 /obj/structure/bookcase/random,
 /obj/machinery/light/fueled/wallfire/candle/r,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "nDi" = (
 /obj/structure/stairs{
 	dir = 4
@@ -22499,10 +22459,48 @@
 /area/indoors/town/garrison)
 "nII" = (
 /obj/structure/rack/shelf/biggest,
-/obj/item/reagent_containers/glass/cup/teacup,
-/obj/item/reagent_containers/glass/cup/teacup,
-/obj/item/reagent_containers/glass/cup/teacup,
-/obj/item/reagent_containers/glass/cup/teacup,
+/obj/item/reagent_containers/food/snacks/produce/tealeaves_dry{
+	pixel_x = 10;
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/food/snacks/produce/tealeaves_dry{
+	pixel_x = 10;
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/food/snacks/produce/tealeaves_dry{
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/food/snacks/produce/tealeaves_dry{
+	pixel_x = -5;
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/food/snacks/produce/tealeaves_dry{
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = 3;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = 3;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = 3;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = -4;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = -6;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
+	pixel_x = -6;
+	pixel_y = -4
+	},
 /turf/open/floor/blocks,
 /area/under/town/basement)
 "nJd" = (
@@ -22598,7 +22596,7 @@
 	dir = 8
 	},
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "nLy" = (
 /obj/structure/gate{
 	name = "Gate To Rosewood";
@@ -22638,8 +22636,6 @@
 "nMZ" = (
 /obj/structure/fluff/railing/border{
 	dir = 6;
-	pixel_x = 0;
-	pixel_y = 0;
 	density = 0
 	},
 /turf/open/floor/tile/checker,
@@ -22659,6 +22655,12 @@
 /obj/item/restraints/legcuffs/beartrap/armed/camouflage,
 /turf/open/floor/grass/yel,
 /area/outdoors/basin)
+"nNy" = (
+/obj/structure/stairs/stone{
+	dir = 2
+	},
+/turf/open/floor/cobble,
+/area/under/town/basement)
 "nOU" = (
 /obj/effect/decal/cleanable/dirt/cobweb{
 	dir = 4
@@ -22666,7 +22668,7 @@
 /turf/open/floor/cobble,
 /area/under/town/basement)
 "nPa" = (
-/obj/structure/closet/crate/crafted_closet/crafted,
+/obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/armor/gambeson,
 /obj/item/clothing/armor/gambeson,
 /turf/open/floor/wood,
@@ -22715,7 +22717,7 @@
 /area/outdoors/town)
 "nPO" = (
 /obj/structure/table/stone_small,
-/obj/structure/fluff/statue{
+/obj/structure/fluff/statue/necra{
 	pixel_y = 16
 	},
 /turf/open/floor/blocks,
@@ -23065,7 +23067,7 @@
 "ocI" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "ocN" = (
 /obj/structure/hotspring/border/two,
 /obj/effect/falling_sakura,
@@ -23307,7 +23309,6 @@
 /area/outdoors/town)
 "okK" = (
 /obj/structure/fluff/walldeco/psybanner{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/church,
@@ -23508,7 +23509,6 @@
 "oqF" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/bush/tundra{
-	pixel_x = 0;
 	pixel_y = 18
 	},
 /turf/open/floor/grass/cold,
@@ -23540,7 +23540,7 @@
 	pixel_y = 1
 	},
 /turf/open/floor/tile/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "osP" = (
 /obj/structure/chair/bench/couch/lord_secondary,
 /turf/open/floor/carpet/lord/left,
@@ -23598,7 +23598,6 @@
 "ovk" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/herb/rosa{
-	pixel_x = 0;
 	pixel_y = 16
 	},
 /turf/open/floor/grass/cold,
@@ -24001,7 +24000,7 @@
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/natural/bundle/brick,
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "oKV" = (
 /obj/machinery/light/fueled/firebowl,
 /turf/open/floor/cobblerock,
@@ -24021,7 +24020,7 @@
 /obj/item/reagent_containers/food/snacks/produce/grain/wheat,
 /obj/item/reagent_containers/food/snacks/produce/grain/wheat,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "oLJ" = (
 /obj/structure/fluff/railing/wood{
 	dir = 4
@@ -24115,8 +24114,7 @@
 	},
 /obj/effect/decal/borderfall{
 	dir = 1;
-	pixel_x = 16;
-	pixel_y = 0
+	pixel_x = 16
 	},
 /obj/structure/fluff/railing/border{
 	dir = 1
@@ -24217,7 +24215,7 @@
 	pixel_x = 4
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "oQc" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/fluff/railing/wood{
@@ -24342,10 +24340,41 @@
 /area/indoors/town/keep/gate)
 "oUk" = (
 /obj/structure/rack/shelf/biggest,
-/obj/item/reagent_containers/glass/bucket/wooden,
-/obj/item/natural/cloth,
-/obj/item/natural/cloth,
-/obj/item/natural/cloth,
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_x = -13;
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_x = -9;
+	pixel_y = 12
+	},
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_x = -8;
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_x = -13;
+	pixel_y = 10
+	},
+/obj/item/reagent_containers/glass/cup/clay{
+	pixel_y = 10;
+	pixel_x = 2
+	},
+/obj/item/reagent_containers/glass/cup/clay{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/rose{
+	pixel_x = -4;
+	pixel_y = -10
+	},
+/obj/item/reagent_containers/glass/cup/rose{
+	pixel_x = -7;
+	pixel_y = -10
+	},
+/obj/item/reagent_containers/glass/carafe/teapot/rose{
+	pixel_x = 5
+	},
 /turf/open/floor/blocks,
 /area/under/town/basement)
 "oUl" = (
@@ -24494,7 +24523,7 @@
 /area/indoors/town/orphanage)
 "oZf" = (
 /turf/closed/wall/mineral/decowood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "oZM" = (
 /obj/structure/fluff/railing/border{
 	dir = 1
@@ -24846,7 +24875,6 @@
 	dir = 1
 	},
 /obj/machinery/light/fueled/firebowl/standing/blue{
-	pixel_x = 0;
 	pixel_y = 8
 	},
 /turf/open/floor/tile/checker,
@@ -25458,7 +25486,7 @@
 /area/indoors/town/cell)
 "pCc" = (
 /turf/closed/mineral,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "pCe" = (
 /obj/machinery/light/fueled/wallfire/candle{
 	pixel_y = -32
@@ -26249,7 +26277,6 @@
 	pixel_y = 14
 	},
 /obj/item/reagent_containers/glass/cup/silver{
-	pixel_x = 0;
 	pixel_y = 3
 	},
 /obj/item/reagent_containers/glass/cup/silver{
@@ -26381,7 +26408,7 @@
 /area/indoors/town/orphanage)
 "qhM" = (
 /turf/open/floor/cobble,
-/area/indoors/lich)
+/area/indoors/antag/lich)
 "qhZ" = (
 /turf/open/floor/ruinedwood,
 /area/indoors/town/clinic_large)
@@ -26536,7 +26563,7 @@
 "qtB" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/closed/wall/mineral/stone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qtI" = (
 /obj/machinery/light/fueled/torchholder{
 	dir = 4
@@ -26829,10 +26856,10 @@
 	dir = 1
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qBL" = (
 /turf/closed/wall/mineral/craftstone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qCf" = (
 /obj/structure/table/wood/fancy/blue,
 /obj/item/book/secret/ledger,
@@ -26954,13 +26981,13 @@
 	dir = 6
 	},
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qFK" = (
 /obj/structure/carpet/green,
 /obj/structure/carpet/green,
 /obj/structure/chair/wood/alt/chair_noble,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qFQ" = (
 /obj/structure/flora/ausbushes/reedbush,
 /obj/structure/flora/grass/water,
@@ -27020,7 +27047,7 @@
 /obj/structure/fluff/walldeco/vinez/blue{
 	dir = 8
 	},
-/turf/open/floor/cobble,
+/turf/closed/wall/mineral/decorstone,
 /area/under/town/basement)
 "qJk" = (
 /obj/structure/door/fancy{
@@ -27029,7 +27056,7 @@
 /obj/effect/mapping_helpers/access/keyset/manor/Noble2,
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "qJl" = (
 /obj/structure/closet/crate/drawer,
 /turf/open/floor/tile/diamond/blue,
@@ -27519,9 +27546,7 @@
 /area/indoors/town/keep/garrison)
 "qZs" = (
 /obj/structure/fluff/railing/border{
-	dir = 9;
-	pixel_x = 0;
-	pixel_y = 0
+	dir = 9
 	},
 /turf/open/floor/hexstone,
 /area/indoors/town/clinic_large/apothecary)
@@ -27549,9 +27574,7 @@
 /turf/open/floor/ruinedwood,
 /area/indoors/town)
 "rae" = (
-/obj/structure/fluff/statue{
-	name = "The Veiled Lady"
-	},
+/obj/structure/fluff/statue/necra,
 /turf/open/floor/cobble,
 /area/indoors/town/church)
 "raw" = (
@@ -28107,16 +28130,14 @@
 /area/indoors/town/keep/library)
 "rqK" = (
 /obj/structure/fluff/railing/border{
-	dir = 10;
-	pixel_x = 0;
-	pixel_y = 0
+	dir = 10
 	},
 /obj/item/coin/silver/pile,
 /turf/open/floor/tile/checker,
 /area/indoors/town/vault)
 "rqN" = (
 /turf/open/floor/tile,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "rqS" = (
 /obj/structure/fake_machine/scomm{
 	pixel_y = -32
@@ -28349,8 +28370,7 @@
 /area/under/town/basement)
 "rzI" = (
 /obj/effect/decal/carpet/square/black{
-	pixel_y = 31;
-	pixel_x = 0
+	pixel_y = 31
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/shop)
@@ -28378,11 +28398,10 @@
 /area/under/cave)
 "rAw" = (
 /obj/structure/table/wood/reinforced,
-/obj/item/flint,
-/obj/item/flint,
 /obj/structure/fake_machine/mail{
 	mailtag = "Smithy"
 	},
+/obj/item/repair_kit/metal/empty,
 /turf/open/floor/hexstone,
 /area/indoors/town/smithy)
 "rAG" = (
@@ -28462,7 +28481,6 @@
 	dir = 4
 	},
 /obj/structure/fluff/walldeco/psybanner{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/churchmarble,
@@ -28766,7 +28784,6 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = 0;
 	pixel_y = 4
 	},
 /turf/open/floor/ruinedwood,
@@ -28790,7 +28807,7 @@
 /area/outdoors/basin)
 "rLZ" = (
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "rMt" = (
 /obj/structure/bars/pipe{
 	dir = 4
@@ -28859,7 +28876,7 @@
 /area/indoors/town/garrison)
 "rOP" = (
 /turf/closed/mineral/bedrock,
-/area/indoors/lich)
+/area/indoors/antag/lich)
 "rOT" = (
 /obj/structure/closet/crate/chest/wicker,
 /turf/open/floor/ruinedwood,
@@ -28925,7 +28942,7 @@
 	},
 /obj/structure/flora/grass,
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "rQJ" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/dirt/road,
@@ -28938,7 +28955,7 @@
 /obj/structure/bed/hay,
 /obj/effect/decal/cleanable/dirt/cobweb,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "rRq" = (
 /obj/structure/table/wood/crafted,
 /turf/open/floor/tile/kitchen,
@@ -29295,7 +29312,7 @@
 "seO" = (
 /obj/structure/flora/grass/herb/rosa,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "sfp" = (
 /obj/structure/closet/crate/chest/old_crate,
 /obj/machinery/light/fueled/wallfire/candle/blue,
@@ -29388,7 +29405,7 @@
 "sit" = (
 /obj/structure/flora/grass/bush/tundra,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "six" = (
 /obj/structure/stairs{
 	dir = 4
@@ -29416,8 +29433,7 @@
 /obj/structure/fluff/railing/wood{
 	dir = 1;
 	layer = 2.7;
-	pixel_x = -6;
-	pixel_y = 0
+	pixel_x = -6
 	},
 /turf/open/floor/naturalstone,
 /area/under/cave)
@@ -29455,7 +29471,7 @@
 /turf/open/floor/ruinedwood/spiralfade,
 /area/indoors/soilsons)
 "slH" = (
-/obj/structure/closet/crate/crafted_closet/crafted,
+/obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/shoes/boots/leather,
 /obj/item/clothing/shoes/boots/leather,
 /obj/item/clothing/shoes/boots/leather,
@@ -30523,7 +30539,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/bookcase/random,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "sWd" = (
 /obj/structure/fluff/walldeco/church/line{
 	dir = 8
@@ -30556,7 +30572,6 @@
 	pixel_y = -32
 	},
 /obj/structure/wild_plant/nospread/sunflower{
-	pixel_x = 0;
 	pixel_y = -4
 	},
 /turf/open/floor/grass/cold,
@@ -30657,7 +30672,7 @@
 /obj/structure/flora/grass,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "taU" = (
 /obj/structure/lever/wall{
 	dir = 4;
@@ -30729,20 +30744,20 @@
 "tcl" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
-	pixel_x = -6;
-	pixel_y = 9
+	pixel_x = 3;
+	pixel_y = -4
 	},
 /obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
-	pixel_x = -6;
-	pixel_y = 9
+	pixel_x = 3;
+	pixel_y = -4
 	},
 /obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
-	pixel_x = -6;
-	pixel_y = 9
+	pixel_x = 3;
+	pixel_y = -4
 	},
 /obj/item/reagent_containers/food/snacks/produce/coffeebeansroasted{
-	pixel_x = -6;
-	pixel_y = 9
+	pixel_x = 3;
+	pixel_y = -4
 	},
 /obj/item/reagent_containers/food/snacks/bread{
 	pixel_x = -5;
@@ -30978,7 +30993,7 @@
 	pixel_y = 44
 	},
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "tkg" = (
 /obj/structure/fake_machine/scomm,
 /turf/open/floor/tile/diamond/blue,
@@ -31115,7 +31130,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/chair/stool,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "tom" = (
 /turf/open/floor/metal/barograte,
 /area/indoors/town/dwarfin)
@@ -31184,7 +31199,7 @@
 /obj/item/storage/keyring,
 /obj/machinery/light/fueled/wallfire/candle/r,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "tqq" = (
 /obj/structure/fluff/railing/wood{
 	dir = 1;
@@ -31219,7 +31234,6 @@
 /area/indoors/town/orphanage)
 "trt" = (
 /obj/machinery/light/fueled/firebowl/standing{
-	pixel_x = 0;
 	pixel_y = 10
 	},
 /turf/open/floor/ruinedwood/turned,
@@ -31245,6 +31259,13 @@
 /obj/item/weapon/hammer/iron,
 /obj/item/weapon/tongs,
 /obj/item/weapon/tongs,
+/obj/item/flint{
+	pixel_x = -8
+	},
+/obj/item/flint{
+	pixel_x = -7;
+	pixel_y = 8
+	},
 /turf/open/floor/hexstone,
 /area/indoors/town/smithy)
 "tsB" = (
@@ -31655,7 +31676,7 @@
 	pixel_y = 32
 	},
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "tGC" = (
 /obj/structure/stairs{
 	dir = 4
@@ -31908,7 +31929,7 @@
 "tQB" = (
 /obj/structure/flora/grass/tundra,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "tQF" = (
 /obj/structure/closet/crate/chest/wicker{
 	name = "wood basket"
@@ -32541,7 +32562,7 @@
 /obj/structure/chair/stool,
 /obj/machinery/light/fueled/wallfire/candle/r,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "ukI" = (
 /obj/structure/fluff/railing/wood{
 	dir = 8;
@@ -32556,8 +32577,7 @@
 	},
 /obj/effect/decal/borderfall{
 	dir = 1;
-	pixel_x = -15;
-	pixel_y = 0
+	pixel_x = -15
 	},
 /obj/structure/fluff/railing/border{
 	dir = 1
@@ -32819,7 +32839,7 @@
 "urZ" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "usm" = (
 /obj/structure/chair/wood/alt,
 /turf/open/floor/carpet/red,
@@ -33094,7 +33114,7 @@
 /obj/item/reagent_containers/food/snacks/produce/dry_westleach,
 /obj/structure/carpet/green,
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "uCr" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/kitchen/spoon,
@@ -33107,8 +33127,7 @@
 	pixel_y = 1
 	},
 /obj/item/kitchen/spoon{
-	pixel_x = -7;
-	pixel_y = 0
+	pixel_x = -7
 	},
 /obj/item/kitchen/fork,
 /obj/item/kitchen/fork{
@@ -33116,12 +33135,10 @@
 	pixel_y = -2
 	},
 /obj/item/kitchen/fork{
-	pixel_x = 6;
-	pixel_y = 0
+	pixel_x = 6
 	},
 /obj/item/kitchen/fork{
-	pixel_x = -5;
-	pixel_y = 0
+	pixel_x = -5
 	},
 /obj/item/reagent_containers/glass/bowl,
 /obj/item/reagent_containers/glass/bowl{
@@ -33376,7 +33393,6 @@
 	dir = 8
 	},
 /obj/structure/fluff/walldeco/psybanner{
-	pixel_x = 0;
 	pixel_y = -32
 	},
 /turf/open/floor/churchmarble,
@@ -33599,7 +33615,7 @@
 	dir = 8
 	},
 /turf/open/floor/cobblerock/alt,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "uOV" = (
 /obj/effect/decal/cleanable/debris/stone,
 /turf/open/floor/naturalstone,
@@ -33685,7 +33701,6 @@
 /area/indoors/town/shop)
 "uTm" = (
 /obj/structure/rack{
-	pixel_x = 0;
 	pixel_y = 16
 	},
 /obj/item/fishingrod{
@@ -33693,7 +33708,6 @@
 	pixel_y = 5
 	},
 /obj/item/fishingrod{
-	pixel_x = 0;
 	pixel_y = 17
 	},
 /turf/open/floor/ruinedwood,
@@ -33863,8 +33877,7 @@
 	icon_state = "alt_largetable"
 	},
 /obj/item/arcyne_spellobject/scroll{
-	pixel_x = 16;
-	pixel_y = 0
+	pixel_x = 16
 	},
 /turf/open/floor/carpet/lord/center,
 /area/indoors/town/keep/courtagent)
@@ -33904,7 +33917,7 @@
 "vcE" = (
 /obj/structure/fluff/wallclock,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "vcX" = (
 /obj/structure/table/wood,
 /obj/item/paper,
@@ -33983,8 +33996,7 @@
 	dir = 4
 	},
 /obj/structure/flora/ausbushes/brflowers{
-	pixel_x = -4;
-	pixel_y = 0
+	pixel_x = -4
 	},
 /turf/open/floor/grass/cold,
 /area/outdoors/town)
@@ -34149,8 +34161,7 @@
 	name = "Kybraxor's mouth lever";
 	redstone_id = "orphanagelockdown";
 	pixel_y = -1;
-	pulltime = 160;
-	pixel_x = 0
+	pulltime = 160
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/orphanage)
@@ -34219,7 +34230,7 @@
 /area/indoors/town/keep/library)
 "vnQ" = (
 /turf/open/floor/herringbone,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "vnU" = (
 /obj/machinery/light/fueledstreet/blue{
 	dir = 1
@@ -34372,6 +34383,14 @@
 /obj/structure/rack/shelf/biggest,
 /obj/item/natural/bundle/stick,
 /obj/item/natural/bundle/stick,
+/obj/item/grown/log/tree/small{
+	pixel_x = 5;
+	pixel_y = -1
+	},
+/obj/item/grown/log/tree/small{
+	pixel_x = -7;
+	pixel_y = 5
+	},
 /turf/open/floor/blocks,
 /area/under/town/basement)
 "vth" = (
@@ -34586,7 +34605,7 @@
 	pixel_y = -12
 	},
 /turf/open/floor/tile/bath,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "vAS" = (
 /obj/structure/table/map/rosewood{
 	dir = 1
@@ -34758,7 +34777,7 @@
 "vFB" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "vFI" = (
 /obj/item/ore/iron,
 /obj/item/ore/iron,
@@ -35035,6 +35054,10 @@
 "vPa" = (
 /turf/closed/wall/mineral/stonebrick/reddish,
 /area/outdoors/basin)
+"vPg" = (
+/obj/structure/fake_machine/mail_dispenser,
+/turf/open/floor/carpet/royalblack,
+/area/indoors/town/shop)
 "vPm" = (
 /obj/machinery/light/fueled/firebowl,
 /turf/open/floor/cobblerock,
@@ -35083,7 +35106,7 @@
 /obj/effect/landmark/events/haunts,
 /obj/structure/carpet/green,
 /turf/open/floor/wood/nosmooth,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "vRm" = (
 /obj/item/natural/stone,
 /turf/open/floor/naturalstone,
@@ -35187,8 +35210,8 @@
 /turf/open/floor/grass/cold,
 /area/indoors/town/church/chapel)
 "vVA" = (
-/obj/structure/dungeon_entry,
-/turf/open/floor/cobble,
+/obj/structure/dungeon_elevator,
+/turf/open/openspace,
 /area/under/town/basement)
 "vVI" = (
 /obj/effect/falling_leaves,
@@ -35400,7 +35423,7 @@
 /obj/structure/table/wood/plain_alt,
 /obj/item/reagent_containers/peppermill,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wbL" = (
 /obj/structure/spider/stickyweb{
 	dir = 1
@@ -35540,7 +35563,7 @@
 "weU" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/cobblerock/alt,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "weW" = (
 /obj/machinery/light/fueled/torchholder{
 	pixel_y = 28
@@ -35775,7 +35798,7 @@
 "wmE" = (
 /obj/structure/flora/grass/bush_meagre/tundra,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "wmG" = (
 /obj/structure/spider/stickyweb,
 /obj/structure/spider/stickyweb{
@@ -36224,7 +36247,7 @@
 	dir = 9
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wDd" = (
 /obj/effect/decal/cleanable/blood/splatter,
 /turf/open/floor/naturalstone,
@@ -36258,7 +36281,7 @@
 /obj/item/kitchen/fork/iron,
 /obj/item/kitchen/fork/iron,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wDs" = (
 /obj/structure/rack/shelf/big,
 /obj/item/weapon/mace/church{
@@ -36479,7 +36502,7 @@
 /obj/item/rope,
 /obj/machinery/light/fueled/wallfire/candle/lamp,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wHW" = (
 /obj/structure/fermentation_keg/water,
 /turf/open/floor/ruinedwood/spiral,
@@ -36516,7 +36539,7 @@
 	dir = 4
 	},
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wJd" = (
 /obj/structure/fluff/railing/wood,
 /turf/open/floor/dirt,
@@ -36614,7 +36637,7 @@
 "wLS" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/tile/kitchen,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wMq" = (
 /turf/open/floor/metal/barograte,
 /area/indoors/town/keep/magician)
@@ -36636,7 +36659,7 @@
 "wNz" = (
 /obj/structure/flora/ausbushes/brflowers,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "wNI" = (
 /obj/structure/door/red,
 /turf/open/floor/cobble,
@@ -36698,8 +36721,7 @@
 /area/indoors/town/vault)
 "wOO" = (
 /obj/structure/fluff/walldeco/med5{
-	pixel_x = -32;
-	pixel_y = 0
+	pixel_x = -32
 	},
 /turf/open/floor/herringbone,
 /area/indoors/town/clinic_large)
@@ -36746,7 +36768,7 @@
 /area/indoors/town/garrison)
 "wQW" = (
 /turf/open/floor/cobblerock/alt,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "wRd" = (
 /obj/structure/closet/crate/chest/wicker,
 /obj/item/reagent_containers/food/snacks/produce/grain/wheat,
@@ -36952,10 +36974,10 @@
 /obj/item/clothing/head/hatfur,
 /obj/item/clothing/armor/basiceast/crafteast,
 /obj/item/clothing/pants/trou/shadowpants,
-/obj/item/clothing/shoes/boots/armor/matthios/lord,
+/obj/item/clothing/shoes/boots/armor/inhumen/matthios/lord,
 /obj/item/clothing/head/hatfur,
 /obj/item/clothing/shoes/boots/furlinedanklets,
-/obj/item/clothing/shoes/boots/furlinedboots,
+/obj/item/clothing/shoes/boots/furboots,
 /obj/item/clothing/cloak/raincloak/furcloak,
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/keep/lord_appt)
@@ -37057,7 +37079,7 @@
 /obj/item/weapon/hammer/iron,
 /obj/item/natural/bundle/plank,
 /turf/open/floor/wood,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "xav" = (
 /turf/open/floor/hexstone,
 /area/indoors/town/clinic_large/apothecary)
@@ -37313,7 +37335,7 @@
 "xmg" = (
 /obj/structure/closet/crate/chest/gold,
 /turf/open/floor/tile,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "xmk" = (
 /obj/machinery/light/fueled/firebowl/church,
 /turf/open/floor/church,
@@ -37402,8 +37424,7 @@
 	pixel_y = -12
 	},
 /obj/item/reagent_containers/glass/cup/wooden{
-	pixel_x = 2;
-	pixel_y = 0
+	pixel_x = 2
 	},
 /obj/item/reagent_containers/glass/cup/wooden{
 	pixel_x = -6;
@@ -37640,7 +37661,6 @@
 "xzX" = (
 /obj/structure/fluff/railing/wood,
 /obj/structure/flora/grass/tundra{
-	pixel_x = 0;
 	pixel_y = 10
 	},
 /turf/open/floor/grass/cold,
@@ -37819,7 +37839,7 @@
 /obj/structure/flora/grass/tundra,
 /obj/structure/flora/grass/herb/rosa,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "xGy" = (
 /turf/closed/wall/mineral/stone/moss/blue,
 /area/indoors/town/cell)
@@ -38114,7 +38134,6 @@
 /obj/structure/fluff/railing/border,
 /obj/machinery/light/fueled/wallfire/candle,
 /obj/structure/wild_plant/nospread/sunflower{
-	pixel_x = 0;
 	pixel_y = 4
 	},
 /turf/open/floor/grass/cold,
@@ -38248,7 +38267,7 @@
 "xVy" = (
 /obj/machinery/light/fueledstreet/blue,
 /turf/open/floor/grass/cold,
-/area/outdoors/town/noble_manor/yellow)
+/area/outdoors/town/noble_manor/green)
 "xVG" = (
 /obj/structure/table/map{
 	dir = 5
@@ -38305,7 +38324,6 @@
 "xWY" = (
 /obj/structure/table/wood/fancy/blue,
 /obj/item/reagent_containers/glass/cup/silver{
-	pixel_x = 0;
 	pixel_y = 8
 	},
 /obj/item/coin/copper/pile{
@@ -38430,6 +38448,10 @@
 /obj/item/natural/melded/t5,
 /turf/open/floor/tile/masonic/spiral,
 /area/under/town/basement)
+"ybs" = (
+/obj/structure/mercstatue,
+/turf/open/floor/grass/cold,
+/area/outdoors/town/keep)
 "ybJ" = (
 /obj/structure/bars,
 /turf/open/floor/cobblerock,
@@ -38521,7 +38543,7 @@
 "yfh" = (
 /obj/structure/flora/grass,
 /turf/open/floor/dirt/road,
-/area/indoors/town/noble_manor/yellow)
+/area/indoors/town/noble_manor/green)
 "yfi" = (
 /obj/structure/closet/crate/crafted_closet,
 /obj/effect/spawner/guaranteed_map_spawner/listed/cutlery,
@@ -38682,8 +38704,8 @@
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/keep/feast)
 "ymd" = (
-/obj/structure/fluff/statue{
-	pixel_y = 9
+/obj/structure/fluff/statue/necra{
+	pixel_y = 8
 	},
 /turf/open/water/clean,
 /area/indoors/town/merc_guild)
@@ -57352,8 +57374,8 @@ nJJ
 nJJ
 nJJ
 nJJ
-oaJ
-pRK
+gtX
+bpz
 mos
 mos
 mos
@@ -57555,8 +57577,8 @@ nJJ
 mEp
 oaJ
 pRK
-iNi
-qOn
+mos
+egV
 oBd
 gmI
 gmI
@@ -57757,7 +57779,7 @@ nJJ
 pRK
 mos
 qJh
-bDR
+wUw
 dRO
 ofo
 nPp
@@ -57957,9 +57979,9 @@ nJJ
 nJJ
 nJJ
 mos
-mos
+jSI
 vVA
-bDR
+nNy
 ofo
 qOn
 oBd
@@ -58159,9 +58181,9 @@ nJJ
 nJJ
 nJJ
 pRK
-mos
 jSI
-bDR
+jSI
+nNy
 oBd
 oBd
 dRO
@@ -58363,7 +58385,7 @@ nJJ
 dvf
 lgs
 lgs
-iNi
+wUw
 ofo
 shd
 kDy
@@ -59990,7 +60012,7 @@ qPf
 jxh
 vhP
 vhP
-vhP
+iNM
 gBj
 tnl
 dIH
@@ -84414,9 +84436,9 @@ nJJ
 nJJ
 ulG
 aZv
-aZv
-rjc
-rjc
+enz
+bSF
+bSF
 kKb
 nJJ
 nJJ
@@ -94305,7 +94327,7 @@ kKb
 bup
 kKb
 iAN
-efe
+wqg
 kKb
 jvF
 gnK
@@ -100197,7 +100219,7 @@ uVa
 rZe
 rZe
 dma
-dma
+dhK
 huX
 vFO
 gYc
@@ -102193,7 +102215,7 @@ duR
 dkd
 vbK
 wAO
-cSl
+nwx
 eEv
 cSl
 gMZ
@@ -104406,7 +104428,7 @@ lyv
 lyv
 lyv
 kUY
-glq
+vPg
 glq
 cpV
 kUY
@@ -138485,7 +138507,7 @@ euU
 oFc
 oFc
 isO
-lRy
+nTy
 gcA
 nTy
 ePY
@@ -138690,7 +138712,7 @@ isO
 nTy
 nTy
 nTy
-lRy
+nTy
 nTy
 nTy
 nTy
@@ -138890,11 +138912,11 @@ oFc
 csT
 oFF
 gcA
-lRy
+nTy
 nTy
 gcA
 nTy
-isR
+gcA
 nTy
 oFF
 csT
@@ -139094,7 +139116,7 @@ isO
 nTy
 gcA
 gcA
-lRy
+nTy
 nTy
 gcA
 gcA
@@ -139293,7 +139315,7 @@ euU
 csT
 csT
 isO
-isR
+gcA
 nTy
 nTy
 dEk
@@ -180521,7 +180543,7 @@ aYU
 ewa
 aYU
 ewa
-tck
+ybs
 tck
 gLm
 rZA

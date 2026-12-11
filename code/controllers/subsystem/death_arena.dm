@@ -5,6 +5,8 @@ SUBSYSTEM_DEF(death_arena)
 	flags = SS_NO_INIT
 	priority = 1
 
+	theatrical_msg = "Waking the dead..."
+
 	var/turf/first_spawn
 	var/turf/second_spawn
 	var/list/waiting_fighters = list()
@@ -194,7 +196,7 @@ SUBSYSTEM_DEF(death_arena)
 	desc = "It awaits an offering of your triumphs"
 	icon = 'icons/roguetown/misc/structure.dmi'
 	icon_state = "ravox_altar"
-	max_integrity = 1000000000
+	max_integrity = INTEGRITY_UNBREAKABLE
 
 /obj/structure/table/wood/fine/altar/after_added_effects(obj/item/item, mob/user)
 	if(!istype(item, /obj/item/bodypart/head))
@@ -212,7 +214,7 @@ SUBSYSTEM_DEF(death_arena)
 	plane = GAME_PLANE_UPPER
 	anchored = TRUE
 	density = TRUE
-	max_integrity = 1000000000
+	max_integrity = INTEGRITY_UNBREAKABLE
 	resistance_flags = INDESTRUCTIBLE
 
 
@@ -225,7 +227,7 @@ SUBSYSTEM_DEF(death_arena)
 	plane = GAME_PLANE_UPPER
 	anchored = TRUE
 	density = TRUE
-	max_integrity = 1000000000
+	max_integrity = INTEGRITY_UNBREAKABLE
 	resistance_flags = INDESTRUCTIBLE
 
 /obj/structure/underworld/necra/Initialize()

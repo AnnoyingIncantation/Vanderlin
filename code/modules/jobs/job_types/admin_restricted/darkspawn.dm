@@ -15,12 +15,14 @@
 		/datum/attribute/skill/combat/bows = 50,
 		/datum/attribute/skill/combat/swords = 60,
 		/datum/attribute/skill/combat/polearms = 60,
+		/datum/attribute/skill/combat/polearms/staves = 60,
 		/datum/attribute/skill/combat/whipsflails = 60,
 		/datum/attribute/skill/misc/climbing = 50,
 		/datum/attribute/skill/misc/athletics = 50,
-		/datum/attribute/skill/misc/reading = 30,
+		/datum/attribute/skill/educated/reading = 30,
 		/datum/attribute/skill/magic/holy = 60,
 		/datum/attribute/skill/magic/arcane = 60,
+		/datum/attribute/skill/magic/arcane/death = 60,
 		/datum/attribute/skill/magic/blood = 60,
 	)
 
@@ -36,7 +38,7 @@
 	cmode_music = 'sound/music/cmode/antag/combat_cult.ogg'
 	allowed_patrons = list(/datum/patron/inhumen/zizo)
 
-	outfit = /datum/outfit/darkspawn
+	outfit = /datum/outfit/admin/darkspawn
 	honorary = "Lord"
 	honorary_f = "Lady"
 
@@ -81,9 +83,9 @@
 		TRAIT_LIMBATTACHMENT,
 		TRAIT_DEADNOSE,
 		TRAIT_STEELHEARTED,
-		TRAIT_SORCERER,
-		TRAIT_NOPAIN,
+		TRAIT_BLOOD_SORCERER,
 		TRAIT_VITAE_USER,
+		TRAIT_NOPAIN,
 	)
 
 	languages = list(
@@ -96,6 +98,7 @@
 		/datum/language/thievescant,
 		/datum/language/undead
 	)
+	book_type = /obj/item/recipe_book/arcyne
 
 /datum/job/admin/darkspawn/after_spawn(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
@@ -115,19 +118,9 @@
 		spawned.dna.species.soundpack_m = new /datum/voicepack/male/darkspawn()
 		spawned.dna.species.organs[ORGAN_SLOT_EYES] = /obj/item/organ/eyes/night_vision/nightmare
 
-	var/list/eye_list = spawned.getorganslotlist(ORGAN_SLOT_EYES)
-	for(var/obj/item/organ/eyes/eyes as anything in eye_list)
-		eyes.Remove(spawned,1)
-		QDEL_NULL(eyes)
+	spawned.grant_nightmare_eyes()
 
-	var/obj/item/organ/eyes/LE = new /obj/item/organ/eyes/night_vision/nightmare
-	var/obj/item/organ/eyes/RE = new /obj/item/organ/eyes/night_vision/nightmare
-	LE.switch_side(LEFT_SIDE)
-
-	LE.Insert(spawned)
-	RE.Insert(spawned)
-
-/datum/outfit/darkspawn
+/datum/outfit/admin/darkspawn
 	name = JOB_ADMIN_DARKSPAWN
 	pants = /obj/item/clothing/pants/trou/formal/shorts
 	shoes = /obj/item/clothing/shoes/courtphysician/female

@@ -1,11 +1,11 @@
 /datum/action/cooldown/spell/hammer_fall
 	name = "Hammerfall"
-	desc = ""
+	desc = "Smash down your hammer with Malum's blessing, destroying objects around you and knocking people down."
 	button_icon_state = "craft_buff"
 	sound = 'sound/items/bsmithfail.ogg'
 	charge_sound = 'sound/magic/holycharging.ogg'
 
-	spell_type = SPELL_MIRACLE
+	spell_type = SPELL_DIVINE_MIRACLE
 	antimagic_flags = MAGIC_RESISTANCE_HOLY
 	associated_skill = /datum/attribute/skill/magic/holy
 	required_items = list(/obj/item/clothing/neck/psycross/silver/divine/malum)

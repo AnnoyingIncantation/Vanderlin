@@ -20,8 +20,8 @@
 		/datum/attribute/skill/combat/bows = 30,
 		/datum/attribute/skill/misc/riding = 40,
 		/datum/attribute/skill/misc/athletics = 30,
-		/datum/attribute/skill/misc/reading = 30,
-		/datum/attribute/skill/labor/mathematics = 30,
+		/datum/attribute/skill/educated/reading = 30,
+		/datum/attribute/skill/educated/mathematics = 30,
 		/datum/attribute/skill/misc/climbing = 30,
 	)
 
@@ -45,12 +45,12 @@
 	head = /obj/item/clothing/head/helmet/visored/zizo
 	neck = /obj/item/clothing/neck/chaincoif
 	shirt = /obj/item/clothing/shirt/shadowshirt
-	armor = /obj/item/clothing/armor/plate/full/zizo
+	armor = /obj/item/clothing/armor/plate/full/inhumen/zizo
 	cloak = /obj/item/clothing/cloak/half/shadowcloak/cult
 	wrists = /obj/item/clothing/neck/psycross/zizo
-	gloves = /obj/item/clothing/gloves/plate/zizo
-	pants = /obj/item/clothing/pants/platelegs/zizo
-	shoes = /obj/item/clothing/shoes/boots/armor/zizo
+	gloves = /obj/item/clothing/gloves/plate/inhumen/zizo
+	pants = /obj/item/clothing/pants/platelegs/inhumen/zizo
+	shoes = /obj/item/clothing/shoes/boots/armor/inhumen/zizo
 	belt = /obj/item/storage/belt/leather/plaquesilver
 	beltl = /obj/item/weapon/whip/spiderwhip
 	beltr = /obj/item/weapon/knife/dagger/steel/dirk
@@ -79,7 +79,7 @@
 		/datum/attribute/skill/misc/climbing = 30,
 		/datum/attribute/skill/misc/swimming = 20,
 		/datum/attribute/skill/misc/athletics = 30,
-		/datum/attribute/skill/misc/reading = 10,
+		/datum/attribute/skill/educated/reading = 10,
 		/datum/attribute/skill/misc/riding = 10,
 	)
 

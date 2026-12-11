@@ -42,6 +42,7 @@
 			/obj/effect,
 			/mob/dead))
 	RegisterSignal(SSdcs,COMSIG_MOB_ACTIVE_PERCEPTION,PROC_REF(on_active_perception))
+	ADD_TRAIT(src, TRAIT_REDSTONE, "redstone")
 
 /obj/structure/trap/Destroy()
 	qdel(spark_system)
@@ -116,7 +117,7 @@
 ///Common checks to make sure we can trigger the trap.
 /// True == Yep we good.
 /obj/structure/trap/proc/trap_check(mob/living/victim)
-	if(istype(get_area(loc), /area/overlord_lair) && (victim.has_faction("overlord")))
+	if(istype(get_area(loc), /area/overlord_lair) && (victim.has_faction(FACTION_OVERLORD)))
 		return FALSE
 	if(last_trigger + time_between_triggers > world.time)
 		return FALSE

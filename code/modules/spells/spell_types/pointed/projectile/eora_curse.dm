@@ -1,10 +1,10 @@
 /datum/action/cooldown/spell/projectile/eora_curse
 	name = "Eora's Curse"
-	desc = ""
+	desc = "Send forth her curse! Bringing down drunkness, disorientation and misfortune upon them!"
 	button_icon_state = "curse2"
 	sound = 'sound/magic/whiteflame.ogg'
 
-	spell_type = SPELL_MIRACLE
+	spell_type = SPELL_DIVINE_MIRACLE
 	antimagic_flags = MAGIC_RESISTANCE_HOLY
 	associated_skill = /datum/attribute/skill/magic/holy
 	required_items = list(/obj/item/clothing/neck/psycross/silver/divine/eora)

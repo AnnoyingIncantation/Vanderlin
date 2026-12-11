@@ -1,10 +1,10 @@
 /datum/action/cooldown/spell/undirected/locate_dead
 	name = "Locate Corpse"
-	desc = ""
+	desc = "Through Necra's guidance, find the corpses in need of burial."
 	button_icon_state = "necraeye"
 	sound = 'sound/magic/whiteflame.ogg'
 
-	spell_type = SPELL_MIRACLE
+	spell_type = SPELL_DIVINE_MIRACLE
 	antimagic_flags = MAGIC_RESISTANCE_HOLY
 	associated_skill = /datum/attribute/skill/magic/holy
 	required_items = list(/obj/item/clothing/neck/psycross/silver/divine/necra)

@@ -14,6 +14,8 @@ SUBSYSTEM_DEF(gamemode)
 	wait = 2 SECONDS
 	lazy_load = FALSE
 
+	theatrical_msg = "Deciding method of torture..."
+
 	///world.time of our last devotion check we add 2 minutes to this to determine if we should switch storytellers
 	var/last_devotion_check = 0
 
@@ -832,12 +834,14 @@ SUBSYSTEM_DEF(gamemode)
 		return TRUE
 
 	var/ttime = world.time - SSticker.round_start_time
+
+	if(roundvoteend)
+		if(ttime >= round_ends_at)
+			return TRUE
+
 	if(ttime >= GLOB.round_timer)
-		if(roundvoteend)
-			if(ttime >= round_ends_at)
-				return TRUE
-		else if(!SSvote.mode)
-			SSvote.initiate_vote("endround", "The Gods")
+		if(!SSvote.mode && !roundvoteend)
+			SSvote.initiate_vote("endround", "The Gods", TRUE)
 
 	if(SSmapping.retainer.head_rebel_decree)
 		if(reb_end_time == 0)
@@ -1495,6 +1499,7 @@ SUBSYSTEM_DEF(gamemode)
 		STATS_ALIVE_HALF_ELVES,
 		STATS_ALIVE_HALF_DROWS,
 		STATS_ALIVE_HALF_ORCS,
+		STATS_ALIVE_DWARF_ORCS,
 		STATS_ALIVE_KOBOLDS,
 		STATS_ALIVE_RAKSHARI,
 		STATS_ALIVE_AASIMAR,
@@ -1659,6 +1664,8 @@ SUBSYSTEM_DEF(gamemode)
 				record_round_statistic(STATS_ALIVE_MEDICATORS)
 			if(ishalfling(human_mob))
 				record_round_statistic(STATS_ALIVE_HALFLINGS)
+			if(isdwarforc(human_mob))
+				record_round_statistic(STATS_ALIVE_DWARF_ORCS)
 
 			// Chronicle statistics
 

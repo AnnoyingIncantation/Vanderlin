@@ -3,7 +3,7 @@
 
 /obj/item/weapon/whip
 	name = "whip"
-	desc = "A leather whip, intertwining rope, leather and a fanged tip to inflict enormous pain. Favored by slavers and beast-tamers."
+	desc = "A leather whip, intertwining rope, leather, and a fanged tip to inflict enormous pain. Favored by slavers and beast-tamers."
 	icon_state = "whip"
 	icon = 'icons/roguetown/weapons/32/whips_flails.dmi'
 	force = DAMAGE_WHIP
@@ -25,6 +25,7 @@
 	sellprice = 30
 	grid_width = 32
 	grid_height = 64
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_LEATHER
 
 	weapon_special = /datum/special_intent/whip_coil
 	item_weight = 500 GRAMS
@@ -41,14 +42,15 @@
 //................ Repenta En ............... //
 /obj/item/weapon/whip/repenta
 	name = "\proper repenta en"
-	desc = "An extremely well maintained whip with a steel grip and a wire wrapped length. Only a fool would stand within reach of this weapon."
+	desc = "An extremely well-maintained whip with a steel grip and a wire-wrapped length. Only a fool would stand within reach of this weapon."
 	icon_state = "whip_repenta"
 	force = DAMAGE_WHIP + 4
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/steel
-	max_integrity = INTEGRITY_STRONG
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_STEEL * INTEGRITY_SPECIAL_BONUS
 	sellprice = 50
 	item_weight = 600 GRAMS
+	pickpocket_difficulty = SKILL_RANK_EXPERT
 
 //................ Bronze Whip ............... //
 /obj/item/weapon/whip/bronze
@@ -58,37 +60,56 @@
 	force = DAMAGE_WHIP + 1
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/bronze
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_BRONZE
 
 //................ Butler Whip ............... //
 /obj/item/weapon/whip/bronze/butler
 	name = "crown's will"
 	desc = "A pale corded whip with a bronze handle and tip, intended more as a ceremonial piece than a weapon it can still strike with deadly precision."
 	icon_state = "whip_butler"
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_BRONZE * INTEGRITY_SPECIAL_BONUS
+	pickpocket_difficulty = SKILL_RANK_EXPERT
 
 //................ Steel Whip ............... //
 /obj/item/weapon/whip/steel
 	name = "steel whip"
-	desc = "A whip with a steel handle, core and tip."
+	desc = "A whip with a steel handle, core, and tip."
 	icon_state = "whip_steel"
 	force = DAMAGE_WHIP + 3
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/steel
-	max_integrity = INTEGRITY_STRONGEST
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_STEEL
 
 //................ Silver Whip ............... //
 /obj/item/weapon/whip/silver
 	name = "silver whip"
-	desc = "A whip with a silver handle, core and tip. It has been modified for inflicting burning pain on nitebeasts."
+	desc = "A whip with a silver handle, core, and tip. It has been modified for inflicting burning pain on nitebeasts."
 	icon_state = "whip_silver"
 	force = DAMAGE_WHIP + 2
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/silver
-	max_integrity = INTEGRITY_STRONG * 0.8
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_SILVER
 	item_weight = 550 GRAMS
 
 /obj/item/weapon/whip/silver/Initialize(mapload)
 	. = ..()
-	enchant(/datum/enchantment/silver)
+	enchant(/datum/enchantment/on_hit/silver)
+
+/obj/item/weapon/whip/truesilver
+	name = "truesilver whip"
+	desc = "A blued leather corded whip with a handle, core and tip forged with truesilver."
+	icon_state = "whip_lunar"
+	force = DAMAGE_WHIP + 2
+	resistance_flags = FIRE_PROOF
+	smeltresult = null
+	melt_amount = 100
+	melting_material = /datum/material/truesilver
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_TRUESILVER
+	item_weight = 550 GRAMS
+
+/obj/item/weapon/whip/truesilver/Initialize(mapload)
+	. = ..()
+	enchant(/datum/enchantment/on_hit/truesilver)
 
 //................ Psydon Whip ............... //
 /obj/item/weapon/whip/psydon
@@ -99,7 +120,7 @@
 	force = DAMAGE_WHIP + 2
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/silverblessed
-	max_integrity = INTEGRITY_STRONG * 0.8
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_SILVER
 	item_weight = 550 GRAMS
 
 /obj/item/weapon/whip/psydon/Initialize(mapload)
@@ -107,10 +128,12 @@
 	AddComponent(/datum/component/psyblessed, FALSE, 3, FALSE, 50, 1, TRUE)
 
 /obj/item/weapon/whip/psydon/relic
-	name = "Daybreak"
-	desc = "Holding this blessed silver evokes memories of the grand cathedrals, testaments to humanity’s faith. There, upon the ceiling, was painted a scene-most-beautiful: of Psydon, robed, in battle against the archdevils. Bring daelight to the faithful."
+	name = "Daebreak"
+	desc = "Holding this blessed silver evokes memories of the grand cathedrals, testaments to humenity’s faith. There, upon the ceiling, was painted a scene-most-beautiful: of Psydon, robed, in battle against the archdevils. Bring daelight to the faithful."
 	icon_state = "psywhip"
 	item_weight = 550 GRAMS
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_SILVER * INTEGRITY_SPECIAL_BONUS
+	examine_highlight_type = /datum/examine_highlight/psydonite_relic
 
 /obj/item/weapon/whip/psydon/relic/Initialize(mapload)
 	. = ..()					// Pre-blessed, +5 force, +100 INT, +2 Def, Silver.
@@ -124,21 +147,23 @@
 	force = DAMAGE_WHIP + 4
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/blacksteel
-	max_integrity = INTEGRITY_BLACKSTEEL
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_BLACKSTEEL
 
 //................ Bloodsteel Whip ............... //
 /obj/item/weapon/whip/bloodsteel
 	name = "bloodsteel whip"
-	desc = "A whip with a bloodsteel handle, core and tip."
-	icon_state = "whip_steel"
+	desc = "A whip with a bloodsteel handle, core, and tip."
+	icon_state = "whip_corrupt"
 	force = DAMAGE_WHIP + 3
 	resistance_flags = FIRE_PROOF
-	smeltresult = /obj/item/ingot/bloodsteel
-	max_integrity = INTEGRITY_STRONGEST
+	melting_material = /datum/material/bloodsteel
+	melt_amount = 100
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_BLOODSTEEL
 
 /obj/item/weapon/whip/bloodsteel/Initialize(mapload)
 	. = ..()
-	enchant(/datum/enchantment/bloodcurse)
+	enchant(/datum/enchantment/on_hit/bloodcurse)
+
 //................ Caning Stick.................//
 /obj/item/weapon/whip/cane
 	name = "caning stick"
@@ -191,11 +216,13 @@
 	icon_state = "spiderwhip"
 	force = DAMAGE_WHIP + 3
 	item_weight = 500 GRAMS
+	max_integrity = INTEGRITY_WHIP * INTEGRITY_MOD_BLACKSTEEL
+	pickpocket_difficulty = SKILL_RANK_EXPERT
 
 //................ Chain Whip ............... //
 /obj/item/weapon/whip/chain
 	name = "chain whip"
-	desc = "An iron chain, fixed to a leather grip. Its incredibly heavy, and unwieldy. You'll likely hurt yourself more than anyone else with this."
+	desc = "An iron chain, fixed to a leather grip. It is incredibly heavy and unwieldy. You'll likely hurt yourself more than anyone else with this."
 	icon_state = "whip_chain"
 	force = DAMAGE_WHIP + 3
 	possible_item_intents = list(WHIP_MTLCRACK, WHIP_MTLLASH)
@@ -215,10 +242,12 @@
 	force = DAMAGE_WHIP + 4
 	anvilrepair = /datum/attribute/skill/craft/weapon_repair
 	item_weight = 500 GRAMS
+	pickpocket_difficulty = SKILL_RANK_EXPERT
+	examine_highlight_type = /datum/examine_highlight/divine_weapon/xylix
 
 /obj/item/weapon/whip/nagaika //Import only
 	name = "nagaika whip"
-	desc = "A short but heavy leather whip, sporting a blunt reinforced tip and a longer handle."
+	desc = "A short but heavy leather whip, sporting a blunt, reinforced tip and a longer handle."
 	icon_state = "nagaika"
 	force = DAMAGE_WHIP + 5		//Same as a cudgel/sword for intent purposes. Basically a 2 range cudgel while one-handing.
 	possible_item_intents = list(WHIP_MTLCRACK, WHIP_LASH, SWORD_STRIKE)
@@ -228,7 +257,7 @@
 
 /obj/item/weapon/whip/urumi
 	name = "steel urumi"
-	desc = "A long, flexible whip-like sword originally developed by the Savannah Elves. While an effective weapon, it requires more maintenance compared to other swords."
+	desc = "A long, flexible, whip-like sword originally developed by the Savannah Elves. While an effective weapon, it requires more maintenance compared to other swords."
 	icon_state = "urumi_steel"
 	force = DAMAGE_WHIP + 3
 	wbalance = HARD_TO_DODGE
@@ -236,13 +265,14 @@
 	can_parry = TRUE
 	possible_item_intents = list(WHIP_MTLCRACK, WHIP_LASH, WHIP_CUT)
 	max_blade_int = 200
-	max_integrity = INTEGRITY_STRONG
+	max_integrity = INTEGRITY_URUMI * INTEGRITY_MOD_STEEL
 
 	anvilrepair = /datum/attribute/skill/craft/weapon_repair
 	resistance_flags = FIRE_PROOF
 	sharpness = IS_SHARP
 	blade_dulling = DULLING_BASH
-	smeltresult = /obj/item/ingot/steel_slag
+	melting_material = /datum/material/steel
+	melt_amount = 100
 	item_weight = 800 GRAMS
 
 /obj/item/weapon/whip/urumi/iron
@@ -250,8 +280,8 @@
 	icon_state = "urumi_iron"
 	force = DAMAGE_WHIP
 	max_blade_int = 150
-	max_integrity = INTEGRITY_STANDARD
-	smeltresult = /obj/item/ingot/iron
+	max_integrity = INTEGRITY_URUMI * INTEGRITY_MOD_IRON
+	melting_material = /datum/material/iron
 	item_weight = 850 GRAMS
 
 /obj/item/weapon/whip/urumi/bronze
@@ -259,8 +289,8 @@
 	icon_state = "urumi_bronze"
 	force = DAMAGE_WHIP
 	max_blade_int = 100
-	max_integrity = INTEGRITY_POOR
-	smeltresult = /obj/item/ingot/bronze
+	max_integrity = INTEGRITY_URUMI * INTEGRITY_MOD_BRONZE
+	melting_material = /datum/material/bronze
 	item_weight = 800 GRAMS
 
 /obj/item/weapon/whip/urumi/silver
@@ -268,10 +298,10 @@
 	icon_state = "urumi_silver"
 	force = DAMAGE_WHIP + 1
 	max_blade_int = 160
-	max_integrity = INTEGRITY_STRONG * 0.8
-	smeltresult = /obj/item/ingot/silver
+	max_integrity = INTEGRITY_URUMI * INTEGRITY_MOD_SILVER
+	melting_material = /datum/material/silver
 	item_weight = 750 GRAMS
 
 /obj/item/weapon/whip/urumi/silver/Initialize(mapload)
 	. = ..()
-	enchant(/datum/enchantment/silver)
+	enchant(/datum/enchantment/on_hit/silver)
